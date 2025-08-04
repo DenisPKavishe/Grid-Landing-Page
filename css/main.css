@@ -1,0 +1,197 @@
+ *{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+ }
+ html {
+    font-size: 62.5%;
+ }
+ body{
+    margin: 0;
+ }
+ .wrapper{
+    max-width: 1200px;
+    margin: 0 auto;
+ }
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo a {
+    text-decoration: none;
+    font-size: 24px;
+    color: black;
+}
+nav{
+    margin: 4em;
+    font-size: 3em;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 4.1em;
+    margin: 0;
+}
+nav ul li a{
+    text-decoration: none;
+    color: black;
+    text-transform: uppercase;
+    font-size: 1.6rem;
+    position: relative;
+}
+nav ul li a.active:before{
+    position: absolute;
+    content: "";
+    width: 35%;
+    height: 1px;
+    border-bottom: 2px solid black;
+    bottom: -6px;
+}
+nav ul li a:before{
+    position: absolute;
+    content: "";
+    width: 0%;
+    height: 1px;
+    border-bottom: 2px solid black;
+    bottom: -6px;
+    transition: width .3s;
+}
+main{
+    display: flex;
+    gap:8em;
+    margin-top: 20px;
+}
+.left-col{
+    width: 45%;
+}
+.right-col{
+    flex-grow: 1;
+}
+h1{
+    font-size: 5.2rem;
+    font-weight: normal;
+}
+.subhead{
+    font-size: 1.8rem;
+}
+.cta-btns, .secondary-cta  {
+    display: flex;
+    gap: 2em;
+}
+.primary-cta{
+    background-color: #F1E2D1;
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: black;
+    text-decoration: none;
+    border-radius: 1.9em;
+    padding: 1em 2em;
+}
+.secondary-cta {
+    font-size: 1.8rem;
+    text-decoration: none;
+    color: black;
+    padding: 1rem 0;
+    align-items: center;
+    transition: transform .3s;
+}
+.secondary-cta img{
+    width: 30px;
+    height: 25px;
+    margin-left: -30px;
+}
+.news{
+    display: flex;
+    gap: 3em;
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 8px;
+    margin-top: 12px;
+    position: relative;
+}
+.news:before{
+    position: absolute;
+    content: "";
+}
+.employees{
+    font-size: 34px;
+    margin: 0;
+    font-weight: 200;
+    text-align: center;
+}
+.details{
+    font-size: 18px;
+    margin: 0;
+}
+.right-col{
+    display: grid;
+    gap: 2.3em;
+    grid-template-columns: repeat(2, auto);
+    grid-template-areas: 
+    "left right"
+    "left bottom"
+    ;
+}
+.card{
+    background-color: grey;
+    border-radius: 8px;
+    padding: 1.1em;
+    display: flex;
+    align-items: end;
+    background-size: 150%;
+    transition: background-size 800ms;
+}
+.card1{
+    grid-area: left;
+    background-image: url(../images/side-view-black-woman-running-small-business.jpg);
+    position: relative;
+}
+.card1:before{
+    position: absolute;
+    content: "";
+    /* background: url(../images/price-tag.png);
+    top: 5px;
+    left: 5px;
+    width: 100px;
+    height: 100px; */
+}
+.card2{
+    background-image: url(../images/carefree-dark-skinned-woman-dances-rhythm-music-makes-victory-movement-dressed-yellow-shirt-jeans-moves-against-rack-filled-fashionable-clothes.jpg);
+}
+.card3{
+     background-image: url(../images/shop-clothing-clothes-shop-hanger-modern-shop-boutique.jpg);
+}
+.card-details{
+    background: white;
+    border-radius: 8px;
+    padding: 2em;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.card-details a{
+    color: black;
+    text-decoration: none;
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+.card-details p{
+    font-size: 1.4rem;
+    margin: 0;
+
+}
+nav ul li a:hover:before{
+    width: 35%;
+}
+.primary-cta:hover{
+    background-color: rgb(231, 185, 124);
+}
+.secondary-cta:hover img{
+    transform: translateX(10px);
+}
+.secondary-cta:hover{
+    text-decoration: underline;
+}
+.card:hover{
+    background-size: 160% ;
+}
